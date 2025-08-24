@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template destinos everymundo - Desktop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Añadir referencia a Clan OT si está disponible, o usar una fuente similar como fallback -->
+    <style>
+        @font-face {
+            font-family: 'Clan OT';
+            src: url('https://assets-us-01.kc-usercontent.com/b2956330-c34f-0064-2c6f-27bd5c0147fc/3e63c1f1-7d48-4b71-a2b5-4176770b3dd7/clan-ot-bold.woff') format('woff');
+            font-weight: 700;
+            font-style: normal;
+            font-display: swap;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="img/logo.svg" alt="JetSMART Logo">
+        </div>
+        <div class="header-right">
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Check in</a></li>
+                    <li><a href="#">Administra tu viaje</a></li>
+                    <li class="dropdown">
+                        <a href="#">Portal <i class="fas fa-chevron-down"></i></a>
+                    </li>
+                    <li><a href="#">Iniciar sesión</a></li>
+                    <li class="dropdown">
+                        <a href="#">Clientes BancoEstado <i class="fas fa-chevron-down"></i></a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="country-selector">
+                <div class="country-flag">
+                    <!-- Chile flag using CSS instead of image -->
+                    <div class="flag-chile">
+                        <div class="flag-red"></div>
+                        <div class="flag-white"></div>
+                        <div class="flag-blue"></div>
+                    </div>
+                </div>
+                <span>Chile - Español</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="search-box">
+        <div class="container">
+            <div class="searchbox-wrapper">
+                <div class="search-box-top">
+                    <p>Vuelos a precios exclusivos hacia Antofagasta Chile con JetSMART</p>
+                </div>
+                <div class="search-box-content">
+                    <div class="form-container">
+                        <div class="flight-toggle">
+                            <div class="toggle-option">
+                                <div class="toggle-circle"></div>
+                                <span>Solo Ida</span>
+                            </div>
+                            <div class="toggle-option active">
+                                <div class="toggle-circle active"></div>
+                                <span>Ida y Vuelta</span>
+                            </div>
+                        </div>
+                        <div class="flight-form">
+                            <div class="form-group">
+                                <label for="desde">Desde</label>
+                                <div class="input-container">
+                                    <input type="text" id="desde" placeholder="Seleccionar origen">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="destino">Destino</label>
+                                <div class="input-container filled">
+                                    <input type="text" id="destino" value="Antofagasta (ANF)" class="filled-input">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                            </div>
+                            <div class="form-group date-group">
+                                <label for="ida">Ida</label>
+                                <div class="input-container">
+                                    <input type="text" id="ida" placeholder="DD/MM/YY">
+                                </div>
+                            </div>
+                            <div class="form-group date-group">
+                                <label for="vuelta">Vuelta</label>
+                                <div class="input-container">
+                                    <input type="text" id="vuelta" placeholder="DD/MM/YY">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="pasajeros">Pasajeros</label>
+                                <div class="input-container">
+                                    <input type="text" id="pasajeros" placeholder="1 adulto">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-footer">
+                            <div class="checkbox-container">
+                                <div class="checkbox"></div>
+                                <span>Usar millas AAdvantage®</span>
+                            </div>
+                            <div class="button-group">
+                                <button class="btn-promo"><i class="fas fa-plus"></i> Añadir código promocional</button>
+                                <button class="btn-search">Buscar SMART <i class="fas fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="breadcrumbs">
+        <div class="container">
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><i class="fas fa-chevron-right"></i></li>
+                <li><a href="#">Vuelos</a></li>
+                <li><i class="fas fa-chevron-right"></i></li>
+                <li><a href="#">A Chile</a></li>
+                <li><i class="fas fa-chevron-right"></i></li>
+                <li><a href="#" class="active">A Antofagasta</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="special-banner">
+        <div class="container">
+            <div class="banner-content">
+                <h2>Conoce las ofertas de vuelos que tenemos para ti</h2>
+                <div class="banner-decoration">
+                    <svg class="vector-line-1" viewBox="0 0 255 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 33C59 1 194 1 254 33" stroke="white" stroke-dasharray="3 3"/>
+                    </svg>
+                    <svg class="vector-line-2" viewBox="0 0 132 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 29C34 1 98 1 131 29" stroke="white" stroke-dasharray="3 3"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="flight-search">
+        <div class="container">
+            <div class="search-form-container">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Desde</label>
+                        <div class="input-filled">
+                            <div class="input-content">
+                                <i class="fas fa-plane-departure"></i>
+                                <span>Santiago (SCL)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Hacia</label>
+                        <div class="input-filled">
+                            <div class="input-content">
+                                <i class="fas fa-plane-arrival"></i>
+                                <span>Antofagasta (ANF)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Presupuesto</label>
+                        <div class="input-container budget">
+                            <div class="budget-icon">$</div>
+                            <input type="text" placeholder="Introducir presupuesto máximo">
+                        </div>
+                    </div>
+                </div>
+                <div class="flight-carousel">
+                    <div class="flight-card">
+                        <div class="flight-image" style="background-image: url('img/destination1.jpg');"></div>
+                        <div class="flight-details">
+                            <div class="flight-text">
+                                <h3>Antofagasta<br>(ANF) hacia<br>La Serena (LSC)</h3>
+                                <p class="flight-date">mar 12 nov 2024</p>
+                            </div>
+                            <div class="flight-price">
+                                <div class="price-tag">
+                                    <span class="price-text">desde</span>
+                                    <span class="price-amount">$9.900*</span>
+                                </div>
+                                <button class="btn-turquoise">Buscar SMART</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flight-card">
+                        <div class="flight-image" style="background-image: url('img/destination2.jpg');"></div>
+                        <div class="flight-details">
+                            <div class="flight-text">
+                                <h3>Antofagasta<br>(ANF) hacia<br>La Serena (LSC)</h3>
+                                <p class="flight-date">mar 12 nov 2024</p>
+                            </div>
+                            <div class="flight-price">
+                                <div class="price-tag">
+                                    <span class="price-text">desde</span>
+                                    <span class="price-amount">$9.900*</span>
+                                </div>
+                                <button class="btn-turquoise">Buscar SMART</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flight-card">
+                        <div class="flight-image" style="background-image: url('img/destination3.jpg');"></div>
+                        <div class="flight-details">
+                            <div class="flight-text">
+                                <h3>Antofagasta<br>(ANF) hacia<br>La Serena (LSC)</h3>
+                                <p class="flight-date">mar 12 nov 2024</p>
+                            </div>
+                            <div class="flight-price">
+                                <div class="price-tag">
+                                    <span class="price-text">desde</span>
+                                    <span class="price-amount">$9.900*</span>
+                                </div>
+                                <button class="btn-turquoise">Buscar SMART</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flight-card">
+                        <div class="flight-image" style="background-image: url('img/destination4-3b6ec7.jpg');"></div>
+                        <div class="flight-details">
+                            <div class="flight-text">
+                                <h3>Antofagasta<br>(ANF) hacia<br>La Serena (LSC)</h3>
+                                <p class="flight-date">mar 12 nov 2024</p>
+                            </div>
+                            <div class="flight-price">
+                                <div class="price-tag">
+                                    <span class="price-text">desde</span>
+                                    <span class="price-amount">$9.900*</span>
+                                </div>
+                                <button class="btn-turquoise">Buscar SMART</button>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-arrow prev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-arrow next" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="disclaimer">
+                    <p>*Precios no incluyen tasas ni impuestos, el precio total puede variar.</p>
+                </div>
+                <button class="btn-red">Ver más resultados</button>
+            </div>
+        </div>
+    </section>
+<!-- 
+    <section class="airlines-banner">
+        <div class="container">
+            <div class="banner-content">
+                <div class="banner-logos">
+                    <img src="img/aa-logo.jpg" alt="American Airlines" class="aa-logo">
+                    <img src="img/jetsmart-logo.jpg" alt="JetSMART" class="jetsmart-logo">
+                </div>
+                <div class="banner-text">
+                    <h3>Somos parte del programa de <br>recompensas de American Airlines <br>AAdvantage®</h3>
+                </div>
+                <div class="banner-highlight">
+                    <p>Acumula millas en todos tus vuelos JetSMART</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section class="best-prices">
+        <div class="container">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Descubre los mejores precios hacia Antofagasta con JetSMART</h2>
+                </div>
+                <div class="search-filters">
+                    <div class="form-group">
+                        <label>Desde</label>
+                        <div class="input-container">
+                            <input type="text" placeholder="Elige un origen">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Hacia</label>
+                        <div class="input-container filled">
+                            <input type="text" value="Antofagasta (ANF)">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Presupuesto</label>
+                        <div class="input-container budget">
+                            <div class="budget-icon">$</div>
+                            <input type="text" placeholder="Introducir presupuesto máximo">
+                        </div>
+                    </div>
+                </div>
+                <div class="search-results">
+                    <div class="results-row">
+                        <div class="result-card">
+                            <div class="result-info">
+                                <h3>Antofagasta (ANF) hacia<br>La Serena (LSC)</h3>
+                                <p class="result-date">mie 27 ago 2024</p>
+                                <p class="result-type">Solo ida</p>
+                            </div>
+                            <div class="result-price">
+                                <div class="price-tag">
+                                    <span class="price-text">desde</span>
+                                    <span class="price-amount">$17.900*</span>
+                                </div>
+                                <p class="price-seen">Visto hace: 5 horas</p>
+                            </div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-info">
+                                <h3>Antofagasta (ANF) hacia<br>La Serena (LSC)</h3>
+                                <p class="result-date">mie 27 ago 2024</p>
+                                <p class="result-type">Solo ida</p>
+                            </div>
+                            <div class="result-price">
+                                <div class="price-tag">
+                                    <span class="price-text">desde</span>
+                                    <span class="price-amount">$17.900*</span>
+                                </div>
+                                <p class="price-seen">Visto hace: 5 horas</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="results-row">
+                        <div class="result-card">
+                            <div class="result-info">
+                                <h3>Antofagasta (ANF) hacia<br>La Serena (LSC)</h3>
+                                <p class="result-date">mie 27 ago 2024</p>
+                                <p class="result-type">Solo ida</p>
+                            </div>
+                            <div class="result-price">
+                                <div class="price-tag">
+                                    <span class="price-text">desde</span>
+                                    <span class="price-amount">$17.900*</span>
+                                </div>
+                                <p class="price-seen">Visto hace: 5 horas</p>
+                            </div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-info">
+                                <h3>Antofagasta (ANF) hacia<br>La Serena (LSC)</h3>
+                                <p class="result-date">mie 27 ago 2024</p>
+                                <p class="result-type">Solo ida</p>
+                            </div>
+                            <div class="result-price">
+                                <div class="price-tag">
+                                    <span class="price-text">desde</span>
+                                    <span class="price-amount">$17.900*</span>
+                                </div>
+                                <p class="price-seen">Visto hace: 5 horas</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="results-row">
+                        <div class="result-card">
+                            <div class="result-info">
+                                <h3>Antofagasta (ANF) hacia<br>La Serena (LSC)</h3>
+                                <p class="result-date">mie 27 ago 2024</p>
+                                <p class="result-type">Solo ida</p>
+                            </div>
+                            <div class="result-price">
+                                <div class="price-tag">
+                                    <span class="price-text">desde</span>
+                                    <span class="price-amount">$17.900*</span>
+                                </div>
+                                <p class="price-seen">Visto hace: 5 horas</p>
+                            </div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-info">
+                                <h3>Antofagasta (ANF) hacia<br>La Serena (LSC)</h3>
+                                <p class="result-date">mie 27 ago 2024</p>
+                                <p class="result-type">Solo ida</p>
+                            </div>
+                            <div class="result-price">
+                                <div class="price-tag">
+                                    <span class="price-text">desde</span>
+                                    <span class="price-amount">$17.900*</span>
+                                </div>
+                                <p class="price-seen">Visto hace: 5 horas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="disclaimer">
+                    <p>*Las tarifas que se muestran han sido recolectadas en las últimas 24 horas y es posible que ya no estén disponibles en el momento de la reserva.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="weather-section">
+        <div class="container">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>El tiempo en Antofagasta</h2>
+                </div>
+                <div class="weather-control">
+                    <label>Unidades de medida meteorológica</label>
+                    <div class="unit-selector">
+                        <span>Celsius</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+                <div class="weather-cards">
+                    <div class="weather-card">
+                        <div class="weather-icon">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <div class="weather-info">
+                            <h3>Miércoles</h3>
+                            <p class="weather-description">Cielo claro</p>
+                            <div class="weather-temp">8º C</div>
+                            <p class="weather-date">Mie 10 Jul 2024</p>
+                        </div>
+                    </div>
+                    <div class="weather-card">
+                        <div class="weather-icon">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <div class="weather-info">
+                            <h3>Jueves</h3>
+                            <p class="weather-description">Cielo claro</p>
+                            <div class="weather-temp">8º C</div>
+                            <p class="weather-date">Jue 11 Jul 2024</p>
+                        </div>
+                    </div>
+                    <div class="weather-card">
+                        <div class="weather-icon">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <div class="weather-info">
+                            <h3>Viernes</h3>
+                            <p class="weather-description">Cielo claro</p>
+                            <div class="weather-temp">8º C</div>
+                            <p class="weather-date">Vie 12 Jul 2024</p>
+                        </div>
+                    </div>
+                    <div class="weather-card">
+                        <div class="weather-icon">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <div class="weather-info">
+                            <h3>Sábado</h3>
+                            <p class="weather-description">Cielo claro</p>
+                            <div class="weather-temp">8º C</div>
+                            <p class="weather-date">Sab 13 Jul 2024</p>
+                        </div>
+                    </div>
+                    <div class="weather-card">
+                        <div class="weather-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <div class="weather-info">
+                            <h3>Domingo</h3>
+                            <p class="weather-description">Muy nuboso</p>
+                            <div class="weather-temp">10º C</div>
+                            <p class="weather-date">Dom 14 Jul 2024</p>
+                        </div>
+                    </div>
+                    <div class="weather-card">
+                        <div class="weather-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <div class="weather-info">
+                            <h3>Lunes</h3>
+                            <p class="weather-description">Nubes</p>
+                            <div class="weather-temp">10º C</div>
+                            <p class="weather-date">Lun 15 Jul 2024</p>
+                        </div>
+                    </div>
+                    <div class="weather-card">
+                        <div class="weather-icon">
+                            <i class="fas fa-cloud-rain"></i>
+                        </div>
+                        <div class="weather-info">
+                            <h3>Martes</h3>
+                            <p class="weather-description">Lluvia ligera</p>
+                            <div class="weather-temp">14º C</div>
+                            <p class="weather-date">Mar 16 Jul 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section class="image-banner">
+        <div class="container">
+            <div class="banner-image">
+                <h2>Encántate con nuestros destinos</h2>
+                <img src="img/jetsmart-logo.jpg" alt="Avión JetSMART" class="plane-image">
+            </div>
+        </div>
+    </section> -->
+
+    <section class="content-section">
+        <div class="container">
+            <div class="content-layout">
+                <div class="sidebar">
+                    <nav class="side-nav">
+                        <div class="nav-item">
+                            <div class="nav-icon">
+                                <i class="fas fa-info-circle"></i>
+                            </div>
+                            <span>Acerca de Antofagasta</span>
+                        </div>
+                        <div class="nav-item">
+                            <div class="nav-icon">
+                                <i class="fas fa-plane"></i>
+                            </div>
+                            <span>Acerca del aeropuerto</span>
+                        </div>
+                        <div class="nav-item">
+                            <div class="nav-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <span>¿Qué hacer en Antofagasta?</span>
+                        </div>
+                        <div class="nav-item">
+                            <div class="nav-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>Los imperdibles de Antofagasta</span>
+                        </div>
+                        <div class="nav-item">
+                            <div class="nav-icon">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <span>Preguntas frecuentes</span>
+                        </div>
+                    </nav>
+                </div>
+                <div class="main-content">
+                    <div class="content-card city-intro">
+                        <div class="city-content-header">
+                            <div class="title-wrapper">
+                                <div class="line-left"></div>
+                                <div class="title-container">
+                                    <h2 class="title-turquoise">CONOCE LA CIUDAD DE ANTOFAGASTA</h2>
+                                    <p class="title-blue">VOLANDO A PRECIOS ULTRA BAJOS EN JETSMART</p>
+                                </div>
+                                <div class="line-right"></div>
+                            </div>
+                        </div>
+                        <div class="city-content-body">
+                            <div class="city-image">
+                                <img src="img/la-portada-figma-734e9b.jpg" alt="La Portada, Antofagasta">
+                            </div>
+                            <div class="city-description">
+                                <p>"La Perla Del Norte" o Capital Minera se ubica al Norte de la costa del pacífico y se destaca por su gastronomía, historia, patrimonio, paisajes, turismo aventura, entretención y vida nocturna, todo lo que hará de tu viaje una experiencia totalmente SMART.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-card">
+                        <div class="card-header">
+                            <div class="header-line left"></div>
+                            <h2>ACERCA DEL AEROPUERTO</h2>
+                            <div class="header-line right"></div>
+                        </div>
+                        <div class="airport-info">
+                            <div class="airport-image">
+                                <img src="img/la-portada.jpg" alt="Aeropuerto">
+                            </div>
+                            <div class="airport-description">
+                                <h3>Aeropuerto Andrés Sabella​</h3>
+                                <p>El aeropuerto de Antofagasta es uno de los más llamativos de nuestro país, se ubica al norte de la ciudad muy cerca de la costa, lo que permite que sientas como si estuvieses adentrando al mar cuando aterrizas. Para llegar a la ciudad puedes ir un auto particular, taxi o a través del servicio de los servicios Transfer. El trayecto dura alrededor de de 30 minutos aprox. y te acercan a los puntos más concurridos de la Ciudad.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-card">
+                        <div class="card-header">
+                            <div class="header-line left"></div>
+                            <h2>¿QUÉ HACER EN ANTOFAGASTA?</h2>
+                            <div class="header-line right"></div>
+                        </div>
+                        <div class="activities">
+                            <p>El clima en la región es muy agradable, por lo que sin duda cualquier fin de semana es una muy buena excusa para escaparte. Durante gran parte del año está despejado y templado, sin embargo durante la noche la temperatura desciende drásticamente. Si eres de aquellos que gusta de la cultura de los pueblos, te recomendados viajar hacia el 2do semestre del año y disfrutar de la gran Ruta Patrimonial en donde puedes hacer un recorrido por las fiestas típicas y costumbristas de la región.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="content-card">
+                        <div class="card-header">
+                            <div class="header-line left"></div>
+                            <h2>¡Conoce lOS imperdibles de Antofagasta!</h2>
+                            <div class="header-line right"></div>
+                        </div>
+                        <div class="highlights">
+                            <p>"La Perla Del Norte" o Capital Minera se ubica al Norte de la costa del pacífico y se destaca por su gastronomía, historia, patrimonio, paisajes, turismo aventura, entretención y vida nocturna, todo lo que hará de tu viaje una experiencia totalmente SMART.</p>
+                            <div class="highlights-grid">
+                                <div class="highlight-card">
+                                    <img src="img/la-portada.jpg" alt="La Portada">
+                                    <h3>Monumento Natural La Portada</h3>
+                                    <p>Un enorme arco de rocas volcánicas en medio del océano, la cual se puede observar desde el mirador principal y que además alberga gaviotas, pelícanos y en ocasiones, también se puede observar focas y delfines.</p>
+                                </div>
+                                <div class="highlight-card">
+                                    <img src="img/mano-desierto.jpg" alt="Mano del Desierto">
+                                    <h3>La "Mano del Desierto"</h3>
+                                    <p>Es una escultura que se ubica a 75 km al sur de la ciudad, en el desierto de Atacama y que representa la mano izquierda con 11 metros de altura. Fue construida por el escultor chileno Mario Irarrázaval, en base a hormigón armado.</p>
+                                </div>
+                                <div class="highlight-card">
+                                    <img src="img/centro-historico.jpg" alt="Centro histórico">
+                                    <h3>Centro histórico</h3>
+                                    <p>Fue declarado zona típica por el Consejo de Monumentos Nacionales de Chile, donde se encuentran diferentes construcciones como el Muelle Salitrero, el edificio de la Ex Aduana, el Museo Regional de Antofagasta y la Torre Reloj.</p>
+                                </div>
+                                <div class="highlight-card">
+                                    <img src="img/morro-moreno.jpg" alt="Morro Moreno">
+                                    <h3>Parque Nacional Morro Moreno:</h3>
+                                    <p>Ubicado a 65 km al norte de la ciudad de Antofagasta, en la cordillera de la Costa. Es ideal para realizar senderismo entre la flora y fauna silvestre, junto a una vista al océano pacifico, ideal para visitar en familia.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="content-card">
+                        <div class="card-header">
+                            <div class="header-line left"></div>
+                            <h2>Preguntas frecuentes</h2>
+                            <div class="header-line right"></div>
+                        </div>
+                        <div class="faq-items">
+                            <div class="faq-item">
+                                <div class="faq-question">
+                                    <h3>¿Cuánto dura el vuelo a Antofagasta?</h3>
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="faq-item">
+                                <div class="faq-question">
+                                    <h3>¿Cuál es la mejor época para visitar Antofagasta?</h3>
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
